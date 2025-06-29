@@ -1,0 +1,1 @@
+* DataOps (Data Operations) is a set of practices, processes, and technologies that combines data engineering, data integration, data quality, data security, and data governance to deliver data quickly, efficiently, and securely across an organization. 
